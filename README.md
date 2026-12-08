@@ -127,6 +127,18 @@ V24HE2R2|Riya Patel|22/03/2002|89.00|2|91.50|86.40|9123456789|riya@example.com
 *(Column 5 stores the qualification enum: `1` = Inter, `2` = Diploma.)*
 
 ---
+## Project By
+
+Sri Naga Vijaya Garapati
+
+B.Tech – Electronics and Communication Engineering
+
+Vector India Mini Project
+
+Embedded Systems | LPC2129
+
+---
+
 
 ## Notes for Academic Submission
 
