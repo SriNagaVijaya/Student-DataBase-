@@ -70,6 +70,12 @@ Each node in the Singly Linked List stores:
    <img src="images/Add.png" alt="Student Database Add Record" width="750"/>
 </p>   
 
+
+## Print Record
+<p align="center">
+   <img src="Print/Add.png" alt="Student Database Print Record" width="750"/>
+</p>   
+
 ## Getting Started
 
 ### Prerequisites
@@ -125,6 +131,26 @@ q/Q : Quit from app
 5. Email ID
 
 ---
+
+## Edit Record
+<p align="center">
+   <img src="images/Edit.png" alt="Student Database Edit Record" width="750"/>
+</p>   
+
+
+## Find Record
+<p align="center">
+   <img src="images/Find.png" alt="Student Database Find Record" width="750"/>
+</p>   
+
+
+## Reverse Record
+<p align="center">
+   <img src="images/Reverse.png" alt="Student Database Reverse Record" width="750"/>
+</p>   
+
+
+
 
 ## File Persistence Format
 
