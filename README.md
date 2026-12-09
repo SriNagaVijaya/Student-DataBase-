@@ -1,4 +1,7 @@
-# Student Database Management System (C — Singly Linked List)
+<div align="center">
+
+# Student Database Management System 
+### C-Based Student Data Record System (C — Singly Linked List)
 
 ![Language](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Data Structure](https://img.shields.io/badge/Data%20Structure-Singly%20Linked%20List-2ea44f?style=flat-square)
@@ -6,6 +9,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20WSL-lightgrey?style=flat-square)
 
 A modular, menu-driven **Student Database Management System** written in C. Records are stored dynamically in memory using a **Singly Linked List (SLL)** and persisted across sessions via flat-file storage (`database.txt`).
+
+</div>
 
 ---
 
@@ -51,12 +56,12 @@ Each node in the Singly Linked List stores:
 
 | Field | Format / Example | Notes |
 | :--- | :--- | :--- |
-| **Student ID** | `V24HE2A1` | Unique identifier; duplicates are rejected |
-| **Student Name** | `Akash Sharma` | Supports spaces |
-| **Date of Birth** | `15/08/2001` | Stored as `DD/MM/YYYY` |
+| **Student ID** | `V25HE11G5` | Unique identifier; duplicates are rejected |
+| **Student Name** | `Vijaya` | Supports spaces |
+| **Date of Birth** | `20/01/2004` | Stored as `DD/MM/YYYY` |
 | **Marks (%)** | Matric, Inter **or** Diploma, Graduation | Uses an `enum` + `union` for Inter/Diploma |
 | **Contact Number** | `9876543210` | Stored as string |
-| **Email ID** | `akash@example.com` | Stored as string |
+| **Email ID** | `vijaya@example.com` | Stored as string |
 
 ---
 
@@ -133,13 +138,8 @@ Sri Naga Vijaya Garapati
 
 B.Tech – Electronics and Communication Engineering
 
-Vector India Mini Project
+Vector India C Project
 
-Embedded Systems | LPC2129
+C | Linked List
 
 ---
-
-
-## Notes for Academic Submission
-
-If submitting as a mini-project deliverable, rename the root folder `Student_Database_SLL` to your **Student ID** (for example, `V24HE2A1`) before submission. Both `README.md` (for GitHub) and `readme.txt` (plain text) are included.
