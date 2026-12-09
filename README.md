@@ -14,6 +14,23 @@ A modular, menu-driven **Student Database Management System** written in C. Reco
 
 ---
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Project Structure](#project-structure)
+- [Student Record Schema](#Student-Record-Schema)
+- [Add Record](#Add-Record)
+- [Print Record](#Print-Record)
+- [Getting Started](#Getting-Started)
+- [Menu Reference](#Menu-Reference)
+- [Edit Record](#Edit-Record)
+- [Find Record](#Find-Record)
+- [Reverse Record](#Reverse-Record)
+- [File Persistence Format](#File-Persistence-Format)
+
+---
+
 ## Features
 
 - **Add Student Records (`a/A`)** — Dynamically allocates nodes using `malloc()` and enforces unique Student IDs (duplicates are rejected).
