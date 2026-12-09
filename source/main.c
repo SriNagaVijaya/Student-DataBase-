@@ -1,5 +1,6 @@
 #include "student.h"
 #include <ctype.h>
+#include <stdio.h>
 
 static void show_menu(void) {
     printf("\n--------------- MENU ---------------\n");
@@ -57,7 +58,7 @@ int main(void) {
                 break;
             case 'q':
                 free_list(head);
-                printf("Exiting Student Database. Goodbye!\n");
+                printf("Exiting Student Database.\n");
                 return 0;
             default:
                 printf("Invalid choice. Please select a valid option from the menu.\n");
