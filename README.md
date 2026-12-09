@@ -126,8 +126,8 @@ q/Q : Quit from app
 Records are saved in `database.txt` using a pipe-delimited (`|`) format so spaces inside student names are preserved cleanly:
 
 ```text
-V24HE2A1|Akash Sharma|15/08/2001|92.50|1|88.00|84.20|9876543210|akash@example.com
-V24HE2R2|Riya Patel|22/03/2002|89.00|2|91.50|86.40|9123456789|riya@example.com
+V25HE11G5|Vijaya|20/01/2004|92.50|1|88.00|84.20|9876543210|vijaya@example.com
+V24HE2R2|Riya|22/03/2002|89.00|2|91.50|86.40|9123456789|riya@example.com
 ```
 *(Column 5 stores the qualification enum: `1` = Inter, `2` = Diploma.)*
 
