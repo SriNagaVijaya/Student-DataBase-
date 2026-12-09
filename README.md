@@ -73,7 +73,7 @@ Each node in the Singly Linked List stores:
 
 ## Print Record
 <p align="center">
-   <img src="Print/Add.png" alt="Student Database Print Record" width="750"/>
+   <img src="images/Print.png" alt="Student Database Print Record" width="750"/>
 </p>   
 
 ## Getting Started
