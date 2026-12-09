@@ -31,6 +31,15 @@ A modular, menu-driven **Student Database Management System** written in C. Reco
 
 ---
 
+## Overview
+
+The Student Database Management System is a menu-driven application developed using C programming. It is designed to perform basic student database operations efficiently, providing an easy way to manage student information.
+
+The application allows users to add, delete, search, display, and sort student records. It also supports saving student information using file handling, ensuring that records can be stored and retrieved whenever required.
+
+This project demonstrates the practical application of C programming concepts such as structures, pointers, functions, file handling, and memory management.
+
+---
 ## Features
 
 - **Add Student Records (`a/A`)** — Dynamically allocates nodes using `malloc()` and enforces unique Student IDs (duplicates are rejected).
