@@ -67,7 +67,7 @@ Each node in the Singly Linked List stores:
 
 ## Add Record
 <p align="center">
-   <img src="" alt="Student Database Add Record" width="750"/>
+   <img src="images/Add.png" alt="Student Database Add Record" width="750"/>
 </p>   
 
 ## Getting Started
